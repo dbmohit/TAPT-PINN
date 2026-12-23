@@ -1,0 +1,139 @@
+target,run_id,source,l2_T,flagged_degenerate
+G,A_PT-TC1_seed42,folder 1,0.1889408886457548,False
+C,A_PT-TC2_seed42,folder 1,0.20646218280627102,False
+C,A_PT-TC2_seed43,folder 1,0.21799541479986279,False
+C,A_PT-TC2_seed44,folder 1,0.2773943148016939,False
+S,A_PT-TC3_seed42,folder 1,0.4443996342381501,False
+S,A_PT-TC3_seed43,folder 1,0.47281536340939395,False
+S,A_PT-TC3_seed44,folder 1,0.4723989182959669,False
+C,B_TC1to2_strat1_seed42,folder 1,0.09582073726793848,False
+C,B_TC1to2_strat1_seed43,folder 1,0.10503082124155073,False
+C,B_TC1to2_strat1_seed44,folder 1,0.10360034173663368,False
+C,B_TC1to2_strat2_seed42,folder 1,0.09561607884078333,False
+C,B_TC1to2_strat2_seed43,folder 1,0.09903244849552773,False
+C,B_TC1to2_strat2_seed44,folder 1,0.09391247941302275,False
+C,B_TC1to2_strat3_seed42,folder 1,0.17565903856333775,False
+C,B_TC1to2_strat3_seed43,folder 1,0.2082944643920187,False
+C,B_TC1to2_strat3_seed44,folder 1,0.19872517450891458,False
+C,B_TC1to2_stratunified_seed42,folder 1,0.10403238709937279,False
+C,B_TC1to2_stratunified_seed43,folder 1,0.09764352868058698,False
+C,B_TC1to2_stratunified_seed44,folder 1,0.10523298558189598,False
+S,B_TC1to3_strat1_seed42,folder 1,0.3998095936027076,False
+S,B_TC1to3_strat1_seed43,folder 1,0.40141792242355173,False
+S,B_TC1to3_strat1_seed44,folder 1,0.40525830135891494,False
+S,B_TC1to3_strat2_seed42,folder 1,0.40088343141890354,False
+S,B_TC1to3_strat2_seed43,folder 1,0.3985515342430873,False
+S,B_TC1to3_strat2_seed44,folder 1,0.40109792956521995,False
+S,B_TC1to3_strat3_seed42,folder 1,0.48230030598062223,False
+S,B_TC1to3_strat3_seed43,folder 1,0.48460471389248666,False
+S,B_TC1to3_strat3_seed44,folder 1,0.4614464684388035,False
+S,B_TC1to3_stratunified_seed42,folder 1,0.40319065980075325,False
+S,B_TC1to3_stratunified_seed43,folder 1,0.4017891852149262,False
+S,B_TC1to3_stratunified_seed44,folder 1,0.40458923722626755,False
+S,C_TC2to3_chainB_strat1_seed42,folder 1,0.33521469279407257,False
+S,C_TC2to3_chainB_strat1_seed43,folder 1,0.33011117938410245,False
+S,C_TC2to3_chainB_strat1_seed44,folder 1,0.3339233562801126,False
+S,C_TC2to3_chainB_strat2_seed42,folder 1,0.3367858231530899,False
+S,C_TC2to3_chainB_strat2_seed43,folder 1,0.33830988338192086,False
+S,C_TC2to3_chainB_strat2_seed44,folder 1,0.32851829841196684,False
+S,C_TC2to3_chainB_strat3_seed42,folder 1,0.48248723399403604,False
+S,C_TC2to3_chainB_strat3_seed43,folder 1,0.5057898743974442,False
+S,C_TC2to3_chainB_strat3_seed44,folder 1,0.4741276975952783,False
+S,C_TC2to3_chainB_stratunified_seed42,folder 1,0.3381659316065067,False
+S,C_TC2to3_chainB_stratunified_seed43,folder 1,0.33162189656171553,False
+S,C_TC2to3_chainB_stratunified_seed44,folder 1,0.3372875205078246,False
+S,C_TC2to3_fromPT_strat1_seed42,folder 1,0.3478752972048976,False
+S,C_TC2to3_fromPT_strat1_seed43,folder 1,0.3378196875465432,False
+S,C_TC2to3_fromPT_strat1_seed44,folder 1,0.3432662716937162,False
+S,C_TC2to3_fromPT_strat2_seed42,folder 1,0.35077893263922993,False
+S,C_TC2to3_fromPT_strat2_seed43,folder 1,0.34187090912764834,False
+S,C_TC2to3_fromPT_strat2_seed44,folder 1,0.355553252706036,False
+S,C_TC2to3_fromPT_strat3_seed42,folder 1,0.4565421193528709,False
+S,C_TC2to3_fromPT_strat3_seed43,folder 1,0.47991874402311874,False
+S,C_TC2to3_fromPT_strat3_seed44,folder 1,0.47166532611281003,False
+S,C_TC2to3_fromPT_stratunified_seed42,folder 1,0.3458489779717085,False
+S,C_TC2to3_fromPT_stratunified_seed43,folder 1,0.3478027697687107,False
+S,C_TC2to3_fromPT_stratunified_seed44,folder 1,0.3458593077518262,False
+C,RB_TC1to2_full_seed42,folder 2,0.0948247551471528,False
+C,RB_TC1to2_full_seed43,folder 2,0.09668942575485101,False
+C,RB_TC1to2_full_seed44,folder 2,0.08772639500935302,False
+C,RB_TC1to2_noPC_seed42,folder 2,0.13584119379980208,False
+C,RB_TC1to2_noPC_seed43,folder 2,0.08820713951593047,False
+C,RB_TC1to2_noPC_seed44,folder 2,0.09177110630265493,False
+S,RB_TC1to3_full_seed42,folder 2,0.39969692929138206,False
+S,RB_TC1to3_full_seed43,folder 2,0.4026756528029457,False
+S,RB_TC1to3_full_seed44,folder 2,0.401968160201757,False
+S,RB_TC1to3_noPC_seed42,folder 2,0.40326361181714,False
+S,RB_TC1to3_noPC_seed43,folder 2,0.40456728534019404,False
+S,RB_TC1to3_noPC_seed44,folder 2,0.40157441213908385,False
+S,RB_TC2to3_full_seed42,folder 2,0.34029980124810383,False
+S,RB_TC2to3_full_seed43,folder 2,0.3464838625033804,False
+S,RB_TC2to3_full_seed44,folder 2,0.3464638859571549,False
+S,RB_TC2to3_noPC_seed42,folder 2,0.33997066490637584,False
+S,RB_TC2to3_noPC_seed43,folder 2,0.3363514914516122,False
+S,RB_TC2to3_noPC_seed44,folder 2,0.3472551455874983,False
+C,RBx_TC1to2_misaligned_seed42,folder 2,0.19148645692363522,False
+C,RBx_TC1to2_misaligned_seed43,folder 2,0.210739401663735,False
+C,RBx_TC1to2_misaligned_seed44,folder 2,0.21261750099798174,False
+S,RBx_TC2to3_misaligned_seed42,folder 2,0.44005927218943036,False
+S,RBx_TC2to3_misaligned_seed43,folder 2,0.4540541725900414,False
+S,RBx_TC2to3_misaligned_seed44,folder 2,0.43953866605112585,False
+S,RM_TC3_fromPT_hard_seed42,folder 2,0.24152935315351215,False
+S,RM_TC3_fromPT_hard_seed43,folder 2,0.25915837904697875,False
+S,RM_TC3_fromPT_hard_seed44,folder 2,0.24322903561657772,False
+S,RM_TC3_fromPT_none_seed42,folder 2,0.34189348055311686,False
+S,RM_TC3_fromPT_none_seed43,folder 2,0.34682178680886977,False
+S,RM_TC3_fromPT_none_seed44,folder 2,0.3423580896607063,False
+S,RM_TC3_fromPT_soft_seed42,folder 2,0.3634013847569016,False
+S,RM_TC3_fromPT_soft_seed43,folder 2,0.36395790242484455,False
+S,RM_TC3_fromPT_soft_seed44,folder 2,0.3556659829689055,False
+S,RM_TC3_scratch_hard_seed42,folder 2,0.8636587541485635,True
+S,RM_TC3_scratch_hard_seed43,folder 2,0.8636587823308947,True
+S,RM_TC3_scratch_hard_seed44,folder 2,0.7320264297781909,False
+S,RM_TC3_scratch_none_seed42,folder 2,0.4787201535988735,False
+S,RM_TC3_scratch_none_seed43,folder 2,0.466916017195187,False
+S,RM_TC3_scratch_none_seed44,folder 2,0.44731856986400603,False
+S,RM_TC3_scratch_soft_seed42,folder 2,0.48698147429465,False
+S,RM_TC3_scratch_soft_seed43,folder 2,0.4663107894267103,False
+S,RM_TC3_scratch_soft_seed44,folder 2,0.4794246986912932,False
+G,A_PT-TC1_seed43,repredict_mc,0.09029711208072692,False
+G,A_PT-TC1_seed44,repredict_mc,0.12481849362826206,False
+S,C_TC2to3_fromPT_stratunified_seed42,repredict_mc,0.3402965305099971,False
+S,C_TC2to3_fromPT_stratunified_seed43,repredict_mc,0.34223671052056726,False
+S,C_TC2to3_fromPT_stratunified_seed44,repredict_mc,0.34403680361574773,False
+G,RA_PT-TC1_noSplit_seed42,repredict_mc,0.04597787741175953,False
+G,RA_PT-TC1_noSplit_seed43,repredict_mc,0.048844174729801466,False
+G,RA_PT-TC1_noSplit_seed44,repredict_mc,0.04316158066596363,False
+G,RA_PT-TC1_none_seed42,repredict_mc,0.04375911422420877,False
+G,RA_PT-TC1_none_seed43,repredict_mc,0.04690422303706052,False
+G,RA_PT-TC1_none_seed44,repredict_mc,0.04942512168385296,False
+C,RA_PT-TC2_noSplit_seed42,repredict_mc,0.11683131954050437,False
+C,RA_PT-TC2_noSplit_seed43,repredict_mc,0.4224676322531394,False
+C,RA_PT-TC2_noSplit_seed44,repredict_mc,0.2489716428368318,False
+C,RA_PT-TC2_none_seed42,repredict_mc,0.11735623714793768,False
+C,RA_PT-TC2_none_seed43,repredict_mc,0.16156236335735963,False
+C,RA_PT-TC2_none_seed44,repredict_mc,0.22631816003285524,False
+S,RA_PT-TC3_noSplit_seed42,repredict_mc,0.7041456464970807,False
+S,RA_PT-TC3_noSplit_seed43,repredict_mc,0.7618215514000508,False
+S,RA_PT-TC3_noSplit_seed44,repredict_mc,0.8151185970090962,False
+S,RA_PT-TC3_none_seed42,repredict_mc,0.811434009068175,False
+S,RA_PT-TC3_none_seed43,repredict_mc,0.7754125729615324,False
+S,RA_PT-TC3_none_seed44,repredict_mc,0.702585531400959,False
+C,RB_TC1to2_noSplit_seed42,repredict_mc,0.06710639659504337,False
+C,RB_TC1to2_noSplit_seed43,repredict_mc,0.0685138088658749,False
+C,RB_TC1to2_noSplit_seed44,repredict_mc,0.07835953313633373,False
+C,RB_TC1to2_none_seed42,repredict_mc,0.060393963330194256,False
+C,RB_TC1to2_none_seed43,repredict_mc,0.06961790972966947,False
+C,RB_TC1to2_none_seed44,repredict_mc,0.06147776081513681,False
+S,RB_TC1to3_noSplit_seed42,repredict_mc,0.46614955337391606,False
+S,RB_TC1to3_noSplit_seed43,repredict_mc,0.46543989170590233,False
+S,RB_TC1to3_noSplit_seed44,repredict_mc,0.45953697443551644,False
+S,RB_TC1to3_none_seed42,repredict_mc,0.4992686995628275,False
+S,RB_TC1to3_none_seed43,repredict_mc,0.45474091705580927,False
+S,RB_TC1to3_none_seed44,repredict_mc,0.43613378787100254,False
+S,RB_TC2to3_noSplit_seed42,repredict_mc,0.5107637727118942,False
+S,RB_TC2to3_noSplit_seed43,repredict_mc,0.5566248435417611,False
+S,RB_TC2to3_noSplit_seed44,repredict_mc,0.44329669370546215,False
+S,RB_TC2to3_none_seed42,repredict_mc,0.48110409935948645,False
+S,RB_TC2to3_none_seed43,repredict_mc,0.47717423177682405,False
+S,RB_TC2to3_none_seed44,repredict_mc,0.49374507238992227,False

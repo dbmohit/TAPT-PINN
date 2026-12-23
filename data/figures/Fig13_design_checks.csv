@@ -1,0 +1,31 @@
+panel,group,configuration,quantity,mean,sd_ddof1,seed42,seed43,seed44,run_seed42,run_seed43,run_seed44,node_seed42,node_seed43,node_seed44,pbs_jobid_seed42,pbs_jobid_seed43,pbs_jobid_seed44,optimiser_steps,flag
+a,From scratch G,Four windows,l2_T,0.13468549811824793,0.05005663789106134,0.1889408886457548,0.09029711208072692,0.12481849362826206,,,,,,,,,,,
+b,From scratch G,Four windows,wall_min,20.03,0.9366429415737884,21.11,19.54,19.44,A_PT-TC1_seed42,A_PT-TC1_seed43,A_PT-TC1_seed44,aice011,no PBS log,no PBS log,930990,,,18000,"A_PT-TC1_seed43: no PBS log, node unknown; A_PT-TC1_seed44: no PBS log, node unknown"
+a,From scratch G,Single network,l2_T,0.045994544269174875,0.002841333694181895,0.04597787741175953,0.048844174729801466,0.04316158066596363,,,,,,,,,,,
+b,From scratch G,Single network,wall_min,62.050000000000004,0.8254089895318555,62.86,62.08,61.21,RA_PT-TC1_noSplit_seed42,RA_PT-TC1_noSplit_seed43,RA_PT-TC1_noSplit_seed44,scai01,scai01,scai01,969105,969105,969105,60000,
+a,From scratch C,Four windows,l2_T,0.2339506374692759,0.03806269413976025,0.20646218280627102,0.21799541479986279,0.2773943148016939,,,,,,,,,,,
+b,From scratch C,Four windows,wall_min,21.123333333333335,0.20404247923737315,20.9,21.17,21.3,A_PT-TC2_seed42,A_PT-TC2_seed43,A_PT-TC2_seed44,aice011,aice011,aice011,930981,931155,931156,18000,
+a,From scratch C,Single network,l2_T,0.2627568648768252,0.15328376682533232,0.11683131954050437,0.4224676322531394,0.2489716428368318,,,,,,,,,,,
+b,From scratch C,Single network,wall_min,63.92666666666667,0.09073771725877776,64.01,63.94,63.83,RA_PT-TC2_noSplit_seed42,RA_PT-TC2_noSplit_seed43,RA_PT-TC2_noSplit_seed44,scai03,scai03,scai03,969106,969106,969106,60000,
+a,From scratch S,Four windows,l2_T,0.463204638647837,0.016286942615769906,0.4443996342381501,0.47281536340939395,0.4723989182959669,,,,,,,,,,,
+b,From scratch S,Four windows,wall_min,24.393333333333334,5.035963992457981,21.22,30.2,21.76,A_PT-TC3_seed42,A_PT-TC3_seed43,A_PT-TC3_seed44,aice011,scai03,aice011,930984,931148,930986,18000,A_PT-TC3_seed43: 30.2 min on scai03 (other Stage A runs on aice011)
+a,From scratch S,Single network,l2_T,0.7603619316354093,0.05550087209881084,0.7041456464970807,0.7618215514000508,0.8151185970090962,,,,,,,,,,,
+b,From scratch S,Single network,wall_min,70.67,0.8750428560933459,70.66,71.55,69.8,RA_PT-TC3_noSplit_seed42,RA_PT-TC3_noSplit_seed43,RA_PT-TC3_noSplit_seed44,aice001,aice001,aice001,969114,969114,969114,60000,
+a,TAPT-PINN G$\rightarrow$C,Four windows,l2_T,0.09308019197045227,0.0047293345773279935,0.0948247551471528,0.09668942575485101,0.08772639500935302,,,,,,,,,,,
+b,TAPT-PINN G$\rightarrow$C,Four windows,wall_min,16.5,0.03999999999999915,16.54,16.5,16.46,RB_TC1to2_full_seed42,RB_TC1to2_full_seed43,RB_TC1to2_full_seed44,scai02,scai02,scai02,969565,969565,969565,15000,
+a,TAPT-PINN G$\rightarrow$C,Single network,l2_T,0.07132657953241733,0.0061312339395224735,0.06710639659504337,0.0685138088658749,0.07835953313633373,,,,,,,,,,,
+b,TAPT-PINN G$\rightarrow$C,Single network,wall_min,51.18333333333334,0.7837303958207404,51.85,51.38,50.32,RB_TC1to2_noSplit_seed42,RB_TC1to2_noSplit_seed43,RB_TC1to2_noSplit_seed44,scai01,scai01,scai01,969564,969564,969564,50000,
+a,TAPT-PINN G$\rightarrow$S,Four windows,l2_T,0.40144691409869493,0.001556268474445707,0.39969692929138206,0.4026756528029457,0.401968160201757,,,,,,,,,,,
+b,TAPT-PINN G$\rightarrow$S,Four windows,wall_min,16.44333333333333,0.24214320831551958,16.27,16.34,16.72,RB_TC1to3_full_seed42,RB_TC1to3_full_seed43,RB_TC1to3_full_seed44,scai02,scai02,scai02,969565,969565,969565,15000,
+a,TAPT-PINN G$\rightarrow$S,Single network,l2_T,0.4637088065051116,0.0036302950339385685,0.46614955337391606,0.46543989170590233,0.45953697443551644,,,,,,,,,,,
+b,TAPT-PINN G$\rightarrow$S,Single network,wall_min,51.51,0.28000000000000214,51.63,51.71,51.19,RB_TC1to3_noSplit_seed42,RB_TC1to3_noSplit_seed43,RB_TC1to3_noSplit_seed44,scai01,scai01,scai01,969564,969564,969564,50000,
+a,TAPT-PINN C$\rightarrow$S,Four windows,l2_T,0.3444158499028797,0.003564616692151001,0.34029980124810383,0.3464838625033804,0.3464638859571549,,,,,,,,,,,
+b,TAPT-PINN C$\rightarrow$S,Four windows,wall_min,16.293333333333333,0.0873689494805419,16.22,16.39,16.27,RB_TC2to3_full_seed42,RB_TC2to3_full_seed43,RB_TC2to3_full_seed44,scai02,scai02,scai02,969565,969565,969565,15000,
+a,TAPT-PINN C$\rightarrow$S,Single network,l2_T,0.5035617699863725,0.05700630683330989,0.5107637727118942,0.5566248435417611,0.44329669370546215,,,,,,,,,,,
+b,TAPT-PINN C$\rightarrow$S,Single network,wall_min,51.74,0.2651414716712576,51.48,52.01,51.73,RB_TC2to3_noSplit_seed42,RB_TC2to3_noSplit_seed43,RB_TC2to3_noSplit_seed44,scai01,scai01,scai01,969564,969564,969564,50000,
+b,From scratch C,aice011 | scai03,nodes four windows | single network,,,,,,,,,,,,,,,,different nodes
+b,From scratch G,"aice011, no PBS log | scai01",nodes four windows | single network,,,,,,,,,,,,,,,,different nodes
+b,From scratch S,"aice011, scai03 | aice001",nodes four windows | single network,,,,,,,,,,,,,,,,different nodes
+b,TAPT-PINN C$\rightarrow$S,scai02 | scai01,nodes four windows | single network,,,,,,,,,,,,,,,,different nodes
+b,TAPT-PINN G$\rightarrow$C,scai02 | scai01,nodes four windows | single network,,,,,,,,,,,,,,,,different nodes
+b,TAPT-PINN G$\rightarrow$S,scai02 | scai01,nodes four windows | single network,,,,,,,,,,,,,,,,different nodes

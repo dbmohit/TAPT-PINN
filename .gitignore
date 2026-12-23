@@ -1,0 +1,10 @@
+*.h5
+*.npy
+*.log
+__pycache__/
+results/
+.venv/
+venv/
+env/
+.claude/
+CLAUDE.md

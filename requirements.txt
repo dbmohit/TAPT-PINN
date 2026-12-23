@@ -1,0 +1,12 @@
+# Packages imported by the scripts in this repository.
+# TensorFlow, Keras and NumPy: versions used for the re-prediction (diagnostics/).
+# Training (train/) used Keras 3.14.1; its TensorFlow and pyDOE versions were not recorded.
+tensorflow==2.21.0
+keras==3.14.1
+numpy==2.5.3
+pyDOE<1.0          # the scripts import the module 'pyDOE'; releases from 1.2.0 on only provide 'pydoe'
+scipy
+# Diagnostics and figures (pandas, matplotlib, Pillow: versions used to make the figures)
+pandas==3.0.5
+matplotlib==3.11.2
+Pillow==12.3.0

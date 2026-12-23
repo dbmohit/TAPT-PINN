@@ -1,0 +1,63 @@
+#!/bin/sh
+#PBS -N rb23Ss43
+#PBS -P <PROJECT>
+#PBS -l select=1:ncpus=6:ngpus=1:centos=icelake
+#PBS -l walltime=02:30:00
+#PBS -q high
+#PBS -m bea
+#PBS -M $USER@iitd.ac.in
+
+####################### Environment ######################
+echo "=========================================="
+echo $PBS_JOBID
+cat $PBS_NODEFILE
+echo "=========================================="
+cd $PBS_O_WORKDIR
+
+module load apps/miniconda/24.7.1
+source activate
+conda activate tf_hpc
+
+###########################################################
+ulimit -s unlimited
+
+# Stage RB transfer ablation: TC2 -> TC3, arm=noSplit (pcgrad=True, K=1, transfer_mode=whole), strategy 2, seed 43
+# Source: ./results/runs/RA_PT-TC2_noSplit_seed42
+mkdir -p ./results/runs/RB_TC2to3_noSplit_seed43
+cat > ./results/runs/RB_TC2to3_noSplit_seed43/run_meta.json <<'META'
+{
+  "stage": "RB",
+  "test_case": 3,
+  "source": "PT-TC2(seed42,arm=noSplit)",
+  "strategy": "2",
+  "seed": 43,
+  "variant": "ablation_transfer_fromPT",
+  "run_id": "RB_TC2to3_noSplit_seed43",
+  "output_dir": "./results/runs/RB_TC2to3_noSplit_seed43",
+  "prediction_file": "predictions_tl.npy",
+  "arm": "noSplit",
+  "route": "transfer",
+  "pcgrad": true,
+  "n_windows": 1,
+  "transfer_mode": "whole",
+  "bound_mode": "none",
+  "bound_weight": 1.0
+}
+META
+python3 rerun_exp/py_script/adv_tl_ablate.py \
+    --source_dir ./results/runs/RA_PT-TC2_noSplit_seed42 \
+    --source_test 2 \
+    --target_test 3 \
+    --strategy 2 \
+    --epochs 5000 \
+    --lr 1e-3 \
+    --n_pde 200000 \
+    --n_iv 20000 \
+    --n_units 64 \
+    --n_layers 6 \
+    --n_windows 1 \
+    --transfer_mode whole \
+    --skip_scratch \
+    --output_dir ./results/runs/RB_TC2to3_noSplit_seed43 \
+    --seed 43
+

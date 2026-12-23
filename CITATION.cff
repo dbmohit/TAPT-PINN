@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "TAPT-PINN"
+version: "1.0"
+abstract: >-
+  Temporally aligned transfer learning for window-wise physics-informed neural
+  networks of passive tracer transport on the sphere.
+authors:
+  - family-names: "Kumar"
+    given-names: "Mohit"
+    affiliation: "Centre for Atmospheric Sciences, Indian Institute of Technology Delhi, New Delhi, India"
+  - family-names: "Dubey"
+    given-names: "Sarvesh Kumar"
+    affiliation: "Centre for Atmospheric Sciences, Indian Institute of Technology Delhi, New Delhi, India"
