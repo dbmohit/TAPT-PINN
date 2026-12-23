@@ -26,7 +26,7 @@ A physics-informed neural network (PINN) solves the advection of a passive trace
 | `data/metrics/` | Per-run metrics of both sets, mass per run, and wall-clock time per run. |
 | `paths.py` | The one place where the scripts look for the data and write their output. |
 
-The large data (trained networks, logs, loss histories and re-predicted fields) are in the data archive on Zenodo (DOI to be added). It is not part of this repository.
+The large data (trained networks, logs, loss histories and re-predicted fields) are in the data archive `TAPT-PINN_data_v1.0.zip` on Zenodo, https://doi.org/10.5281/zenodo.25578377. It is not part of this repository.
 
 ## Installation
 
@@ -165,5 +165,9 @@ Not yet decided.
 Please cite the GMD paper (reference to be added) and this code:
 
 Kumar, M. and Dubey, S. K.: TAPT-PINN v1.0, Zenodo [code], https://doi.org/10.5281/zenodo.25578211, 2026.
+
+If you use the data, please also cite:
+
+Kumar, M. and Dubey, S. K.: TAPT-PINN v1.0: trained networks and predicted fields for the GMD manuscript, Zenodo [data set], https://doi.org/10.5281/zenodo.25578377, 2026.
 
 This DOI is for version 1.0. The concept DOI https://doi.org/10.5281/zenodo.25578210 always resolves to the latest version. See also `CITATION.cff`.
