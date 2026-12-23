@@ -1,5 +1,7 @@
 # TAPT-PINN v1.0
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25578211.svg)](https://doi.org/10.5281/zenodo.25578211)
+
 Code for the GMD manuscript *TAPT-PINN v1.0: temporally aligned transfer learning for window-wise physics-informed neural networks of passive tracer transport on the sphere* by Mohit Kumar and Sarvesh Kumar Dubey (Centre for Atmospheric Sciences, IIT Delhi).
 
 ## What the model is
@@ -160,4 +162,8 @@ Not yet decided.
 
 ## How to cite
 
-Please cite the GMD paper (reference to be added) and this code (see `CITATION.cff`).
+Please cite the GMD paper (reference to be added) and this code:
+
+Kumar, M. and Dubey, S. K.: TAPT-PINN v1.0, Zenodo [code], https://doi.org/10.5281/zenodo.25578211, 2026.
+
+This DOI is for version 1.0. The concept DOI https://doi.org/10.5281/zenodo.25578210 always resolves to the latest version. See also `CITATION.cff`.

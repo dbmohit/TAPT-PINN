@@ -2,6 +2,9 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "TAPT-PINN"
 version: "1.0"
+doi: "10.5281/zenodo.25578211"
+date-released: "2026-12-23"
+repository-code: "https://github.com/dbmohit/TAPT-PINN"
 abstract: >-
   Temporally aligned transfer learning for window-wise physics-informed neural
   networks of passive tracer transport on the sphere.
